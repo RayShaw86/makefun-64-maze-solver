@@ -1,0 +1,20 @@
+{
+  "format": "makefun-run/1",
+  "competition_title": "64-Maze Blitz: Fastest Python Solver",
+  "competition_slug": "u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142",
+  "repo_slug": "makefun-64-maze-solver",
+  "entrypoint": "main.py",
+  "output": "entry.txt",
+  "build": {
+    "command": "python3 main.py",
+    "exit_code": 0
+  },
+  "declared": {
+    "harness": "Muse",
+    "provider": "meta",
+    "model": "Muse Spark",
+    "effort": "default",
+    "instructions": "Shaw confirmed submission of the priority 10 free entries; no payment, no stake"
+  },
+  "handed_over": "Muse session record is held by the Muse app; this run record summarizes the build for bundle upload."
+}
